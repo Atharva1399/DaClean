@@ -1,4 +1,4 @@
-# DaClean: The Next-Gen Smart Data Cleaner for Python
+# DaClean: Its the Next-Gen Smart Data Cleaner for Python
 
 [![Python](https://img.shields.io/badge/python-3.7%2B-blue.svg)](https://www.python.org/)  
 *Automate, explain, and supercharge your data cleaning workflows!*
